@@ -10,6 +10,7 @@ deliberately simple, unsafe memory model.
 | **Name** | Tuff |
 | **Extension** | `.tuff` |
 | **Syntax** | Mostly C — simple, transparent, nothing hidden or abstracted away |
+| **License** | [GPL-3.0](LICENSE) |
 
 ## Key language features
 
@@ -63,3 +64,7 @@ See [docs/build.md](docs/build.md) for the build system and available commands.
 ## Contributing
 
 For development setup and conventions, see the [docs/](docs/) directory.
+
+## License
+
+Copyright (c) 2026 GalenYost. Licensed under the [GNU General Public License v3.0](LICENSE).
